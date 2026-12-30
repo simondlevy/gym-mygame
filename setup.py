@@ -17,7 +17,7 @@ setup (name = 'gym_mygame',
     packages = ['gym_mygame', 'gym_mygame.envs'],
     author='Simon D. Levy',
     author_email='simon.d.levy@gmail.com',
-    url='https://github.com/simondlevy/studenta21/gym-mygame',
+    url='https://github.com/simondlevy/gym-mygame',
     license='MIT',
     platforms='Linux; Windows; OS X'
     )
